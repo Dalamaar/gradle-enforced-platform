@@ -17,6 +17,11 @@ repositories {
 }
 
 dependencies {
+    implementation(enforcedPlatform("org.wildfly.bom:wildfly-ee:39.0.0.Final"))
+    implementation(enforcedPlatform("org.apache.logging.log4j:log4j-bom:2.25.3"))
+
+    implementation("org.apache.logging.log4j:log4j-api")
+
     // This dependency is exported to consumers, that is to say found on their compile classpath.
     api(libs.commons.math3)
 
